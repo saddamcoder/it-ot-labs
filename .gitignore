@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# OPC UA self-signed certs (generated on first run, contain private keys)
+opcua/certs/
+
+# Runtime output
+opcua/changes.csv
