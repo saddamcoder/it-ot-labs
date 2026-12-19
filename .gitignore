@@ -5,6 +5,3 @@ __pycache__/
 
 # OPC UA self-signed certs (generated on first run, contain private keys)
 opcua/certs/
-
-# Runtime output
-opcua/changes.csv
